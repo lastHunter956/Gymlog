@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es" data-theme="android17">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GymLog · Mira trabajar cada músculo</title>
+<meta name="description" content="App de Android para apuntar tu entrenamiento, seguir tu comida y ver tu cuerpo en 3D. Beta gratuita, con app para el reloj.">
+<meta property="og:title" content="GymLog · Mira trabajar cada músculo">
+<meta property="og:description" content="Tu entrenamiento, tu comida y tu cuerpo en 3D. Beta gratuita para Android, con app para el reloj.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lasthunter956.github.io/Gymlog/">
+<meta name="theme-color" content="#F6E8E0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='18 18 72 72'%3E%3Crect x='18' y='18' width='72' height='72' rx='18' fill='%23FF5722'/%3E%3Cpath fill='%230A0D12' d='M44.5 29.5C33 30 25 35.5 25.5 44.5 26.2 57.5 33.2 70 42 79.5l4.8-5.3C42.2 63.5 40.2 53.5 42.2 44.5 43.2 39.8 45.2 35.2 44.5 29.5zM63.5 29.5C75 30 83 35.5 82.5 44.5 81.8 57.5 74.8 70 66 79.5l-4.8-5.3C65.8 63.5 67.8 53.5 65.8 44.5 64.8 39.8 62.8 35.2 63.5 29.5zM54 27l6.2 10.2v6L54 38.2l-6.2 5v-6zM54 44.5l7 10v6.3l-7-5.4-7 5.4v-6.3zM54 61.8l4.6 7.4L54 80.5l-4.6-11.3z'/%3E%3C/svg%3E">
+<link rel="preload" href="./f/PlusJakartaSans-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./f/PlusJakartaSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{const t=new URLSearchParams(location.search).get('tema')||localStorage.getItem('gymlog-tema');if(['android17','oneui9','terminal'].includes(t))document.documentElement.dataset.theme=t}catch{}if(!scrollY&&!location.hash&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('noche')</script>
+  <script type="module" crossorigin src="./assets/index-CHkHnun8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BIltXRTo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="emblema" viewBox="22 22 64 64"><path d="M44.5 29.5C33 30 25 35.5 25.5 44.5 26.2 57.5 33.2 70 42 79.5l4.8-5.3C42.2 63.5 40.2 53.5 42.2 44.5 43.2 39.8 45.2 35.2 44.5 29.5zM63.5 29.5C75 30 83 35.5 82.5 44.5 81.8 57.5 74.8 70 66 79.5l-4.8-5.3C65.8 63.5 67.8 53.5 65.8 44.5 64.8 39.8 62.8 35.2 63.5 29.5z"/><path class="vertebras" d="M54 27l6.2 10.2v6L54 38.2l-6.2 5v-6zM54 44.5l7 10v6.3l-7-5.4-7 5.4v-6.3zM54 61.8l4.6 7.4L54 80.5l-4.6-11.3z"/></symbol>
+  <symbol id="bajar" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <clipPath id="flor" clipPathUnits="objectBoundingBox"><path d="M0.9960 0.5000L0.9942 0.5129L0.9888 0.5256L0.9805 0.5378L0.9699 0.5494L0.9580 0.5603L0.9459 0.5706L0.9346 0.5806L0.9250 0.5903L0.9178 0.6003L0.9134 0.6108L0.9120 0.6220L0.9132 0.6343L0.9167 0.6475L0.9215 0.6618L0.9268 0.6768L0.9317 0.6922L0.9350 0.7075L0.9362 0.7222L0.9344 0.7359L0.9295 0.7480L0.9215 0.7583L0.9105 0.7666L0.8972 0.7730L0.8823 0.7777L0.8665 0.7812L0.8509 0.7841L0.8361 0.7871L0.8229 0.7907L0.8117 0.7958L0.8026 0.8026L0.7958 0.8117L0.7907 0.8229L0.7871 0.8361L0.7841 0.8509L0.7812 0.8665L0.7777 0.8823L0.7730 0.8972L0.7666 0.9105L0.7583 0.9215L0.7480 0.9295L0.7359 0.9344L0.7222 0.9362L0.7075 0.9350L0.6922 0.9317L0.6768 0.9268L0.6618 0.9215L0.6475 0.9167L0.6343 0.9132L0.6220 0.9120L0.6108 0.9134L0.6003 0.9178L0.5903 0.9250L0.5806 0.9346L0.5706 0.9459L0.5603 0.9580L0.5494 0.9699L0.5378 0.9805L0.5256 0.9888L0.5129 0.9942L0.5000 0.9960L0.4871 0.9942L0.4744 0.9888L0.4622 0.9805L0.4506 0.9699L0.4397 0.9580L0.4294 0.9459L0.4194 0.9346L0.4097 0.9250L0.3997 0.9178L0.3892 0.9134L0.3780 0.9120L0.3657 0.9132L0.3525 0.9167L0.3382 0.9215L0.3232 0.9268L0.3078 0.9317L0.2925 0.9350L0.2778 0.9362L0.2641 0.9344L0.2520 0.9295L0.2417 0.9215L0.2334 0.9105L0.2270 0.8972L0.2223 0.8823L0.2188 0.8665L0.2159 0.8509L0.2129 0.8361L0.2093 0.8229L0.2042 0.8117L0.1974 0.8026L0.1883 0.7958L0.1771 0.7907L0.1639 0.7871L0.1491 0.7841L0.1335 0.7812L0.1177 0.7777L0.1028 0.7730L0.0895 0.7666L0.0785 0.7583L0.0705 0.7480L0.0656 0.7359L0.0638 0.7222L0.0650 0.7075L0.0683 0.6922L0.0732 0.6768L0.0785 0.6618L0.0833 0.6475L0.0868 0.6343L0.0880 0.6220L0.0866 0.6108L0.0822 0.6003L0.0750 0.5903L0.0654 0.5806L0.0541 0.5706L0.0420 0.5603L0.0301 0.5494L0.0195 0.5378L0.0112 0.5256L0.0058 0.5129L0.0040 0.5000L0.0058 0.4871L0.0112 0.4744L0.0195 0.4622L0.0301 0.4506L0.0420 0.4397L0.0541 0.4294L0.0654 0.4194L0.0750 0.4097L0.0822 0.3997L0.0866 0.3892L0.0880 0.3780L0.0868 0.3657L0.0833 0.3525L0.0785 0.3382L0.0732 0.3232L0.0683 0.3078L0.0650 0.2925L0.0638 0.2778L0.0656 0.2641L0.0705 0.2520L0.0785 0.2417L0.0895 0.2334L0.1028 0.2270L0.1177 0.2223L0.1335 0.2188L0.1491 0.2159L0.1639 0.2129L0.1771 0.2093L0.1883 0.2042L0.1974 0.1974L0.2042 0.1883L0.2093 0.1771L0.2129 0.1639L0.2159 0.1491L0.2188 0.1335L0.2223 0.1177L0.2270 0.1028L0.2334 0.0895L0.2417 0.0785L0.2520 0.0705L0.2641 0.0656L0.2778 0.0638L0.2925 0.0650L0.3078 0.0683L0.3232 0.0732L0.3382 0.0785L0.3525 0.0833L0.3657 0.0868L0.3780 0.0880L0.3892 0.0866L0.3997 0.0822L0.4097 0.0750L0.4194 0.0654L0.4294 0.0541L0.4397 0.0420L0.4506 0.0301L0.4622 0.0195L0.4744 0.0112L0.4871 0.0058L0.5000 0.0040L0.5129 0.0058L0.5256 0.0112L0.5378 0.0195L0.5494 0.0301L0.5603 0.0420L0.5706 0.0541L0.5806 0.0654L0.5903 0.0750L0.6003 0.0822L0.6108 0.0866L0.6220 0.0880L0.6343 0.0868L0.6475 0.0833L0.6618 0.0785L0.6768 0.0732L0.6922 0.0683L0.7075 0.0650L0.7222 0.0638L0.7359 0.0656L0.7480 0.0705L0.7583 0.0785L0.7666 0.0895L0.7730 0.1028L0.7777 0.1177L0.7812 0.1335L0.7841 0.1491L0.7871 0.1639L0.7907 0.1771L0.7958 0.1883L0.8026 0.1974L0.8117 0.2042L0.8229 0.2093L0.8361 0.2129L0.8509 0.2159L0.8665 0.2188L0.8823 0.2223L0.8972 0.2270L0.9105 0.2334L0.9215 0.2417L0.9295 0.2520L0.9344 0.2641L0.9362 0.2778L0.9350 0.2925L0.9317 0.3078L0.9268 0.3232L0.9215 0.3382L0.9167 0.3525L0.9132 0.3657L0.9120 0.3780L0.9134 0.3892L0.9178 0.3997L0.9250 0.4097L0.9346 0.4194L0.9459 0.4294L0.9580 0.4397L0.9699 0.4506L0.9805 0.4622L0.9888 0.4744L0.9942 0.4871Z"/></clipPath>
+</defs></svg>
+
+<a class="saltar" href="#descargar">Ir a la descarga</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="GymLog, inicio"><svg><use href="#emblema"/></svg><span>GymLog</span></a>
+  <div class="temas" role="group" aria-label="Aspecto de la página">
+    <button data-set="android17">Android</button><button data-set="oneui9">Samsung</button><button data-set="terminal">Terminal</button>
+  </div>
+  <a class="boton" data-apk href="https://github.com/lastHunter956/Gymlog/releases/latest/download/gymlog.apk"><svg><use href="#bajar"/></svg>Descargar</a>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="fijo">
+    <div class="figura"><canvas data-sec="amanecer" data-tema aria-hidden="true"></canvas><canvas data-sec="escultura" data-tema role="img" aria-label="Escultura del cuerpo humano que gira. El pecho, los hombros, los brazos y la espalda están encendidos"></canvas></div>
+    <h1><span class="nativo">Mira trabajar cada&nbsp;músculo</span><span class="consola"><i>$</i> gymlog <span class="junto">--ver</span> musculos</span></h1>
+    <div class="entrada">
+      <a class="boton grande" data-apk href="https://github.com/lastHunter956/Gymlog/releases/latest/download/gymlog.apk"><svg><use href="#bajar"/></svg>Descargar para Android</a>
+      <small>Gratis durante la beta · 207 MB</small>
+    </div>
+    <p class="nota uno"><b>Se enciende lo que trabaja.</b> Pecho, hombros y bíceps, cada uno por separado.</p>
+    <p class="nota dos"><b>También lo que no ves.</b> La espalda también se enciende cuando le toca.</p>
+  </div>
+</section>
+
+<section class="idea"><p>GymLog apunta tu entrenamiento, sigue tu comida y te enseña tu cuerpo mientras levantas. Sin cuenta. Sin anuncios. Tus datos se guardan en tu teléfono.</p></section>
+
+<section class="serie" id="cuerpo">
+  <div class="fijo">
+    <b class="cifra" id="rep" aria-hidden="true">1</b>
+    <div class="figura"><canvas data-sec="dominada" data-tema role="img" aria-label="El cuerpo hace dos dominadas y los músculos se encienden al subir"></canvas></div>
+    <div class="serie-texto"><h2>Tú haces la repetición</h2><p>Baja por la página y el cuerpo sube contigo.</p></div>
+    <div class="resumen" aria-hidden="true"><b>Serie apuntada</b><p>Dos dominadas y ahora, a descansar.</p></div>
+    <dl class="medidor"><div><dt>Dorsales</dt><dd></dd></div><div><dt>Bíceps</dt><dd></dd></div><div><dt>Espalda alta</dt><dd></dd></div></dl>
+  </div>
+</section>
+
+<section class="dentro" id="app">
+  <h2>Hecha para mirarla de cerca</h2>
+  <div class="bento">
+    <article class="pieza medalla">
+      <canvas data-sec="medalla" role="img" aria-label="Medalla de GymLog que gira y cambia de metal"></canvas>
+      <div class="dicho"><h3>Levanta más, sube de metal</h3><p>Cada ejercicio tiene su medalla y mejora con tus marcas.</p></div>
+      <div class="muesca metales" role="group" aria-label="Metal de la medalla"></div>
+    </article>
+    <article class="pieza columna">
+      <canvas data-sec="columna" role="img" aria-label="Columna vertebral que gira"></canvas>
+      <div class="dicho"><h3>Tu columna, disco a disco</h3></div>
+    </article>
+    <article class="pieza flor"><p><b>6</b>niveles por ejercicio</p></article>
+    <article class="pieza gota"><p><b>0</b>anuncios y ninguna cuenta</p></article>
+    <article class="pieza plato">
+      <i class="sombra"></i><img src="./i/plato.webp" width="748" height="748" alt="Plato con pollo, arroz, aguacate y brócoli" loading="lazy">
+      <ul class="alimentos" aria-label="Ejemplo de análisis"><li>Pollo<b>248</b></li><li>Arroz<b>208</b></li><li>Aguacate<b>160</b></li><li>Brócoli<b>35</b></li><li class="total"><b>651</b> kcal</li></ul>
+      <div class="dicho"><h3>Una foto y a comer</h3><p>El análisis del plato se hace en tu teléfono.</p></div>
+    </article>
+    <article class="pieza reloj" id="reloj">
+      <div class="esfera"><canvas data-sec="reloj" data-tema role="img" aria-label="Reloj con GymLog en la cuenta atrás del descanso"></canvas><svg viewBox="0 0 1100 1200" aria-hidden="true"><path d="M320.6 760.6A280 280 0 1 1 779.4 760.6" pathLength="100"/><text x="550" y="534">01:30</text></svg></div>
+      <div class="dicho"><h3>Deja el teléfono en la mochila</h3><p>Apunta la serie, sigue el descanso y cambia de canción desde tu reloj con Wear OS.</p></div>
+    </article>
+    <article class="pieza mapa">
+      <canvas data-sec="mapa" role="img" aria-label="Mapa del cuerpo: primero la carga de la semana y después lo recuperado que está cada músculo"></canvas><i class="velo"></i>
+      <div class="dicho"><h3>Sabe qué ha descansado</h3><p>Carga de la semana y recuperación, músculo a músculo.</p></div>
+    </article>
+    <article class="pieza tecnica">
+      <div class="dicho"><h3>Tu técnica, simulada</h3><p>Cambia el agarre o la postura y mira cómo se reparte el esfuerzo.</p></div>
+      <div class="movil"><canvas data-sec="tecnica" role="img" aria-label="Pantalla de GymLog con una sentadilla simulada"></canvas></div>
+    </article>
+  </div>
+</section>
+
+<section class="aspectos" id="temas">
+  <div class="figura"><canvas data-sec="telefono" role="img" aria-label="Teléfono con la pantalla de inicio de GymLog en el aspecto elegido"></canvas></div>
+  <div class="aspectos-texto">
+    <h2>Elige su carácter</h2>
+    <p>Tres diseños distintos, no tres colores. Toca uno: cambia la app y también esta página.</p>
+    <div class="eleccion" role="group" aria-label="Aspecto de la app">
+      <button data-set="android17"><b>Android 17</b><span>Formas vivas y colores de tu fondo</span></button>
+      <button data-set="oneui9"><b>Samsung One UI</b><span>Todo al alcance del pulgar</span></button>
+      <button data-set="terminal"><b>Terminal</b><span>Tu entrenamiento en la consola</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="descarga" id="descargar">
+  <div class="caja">
+    <div class="llamada">
+      <div class="invita">
+      <h2>Pruébala antes que nadie</h2>
+      <p>Es una beta: habrá fallos y tu opinión decide qué se arregla primero.</p>
+      <a class="boton grande" data-apk href="https://github.com/lastHunter956/Gymlog/releases/latest/download/gymlog.apk"><svg><use href="#bajar"/></svg>Descargar para Android</a>
+      <p class="estado" role="status" aria-live="polite"></p>
+      <small>Versión 1.2.1 · 207 MB · Android 8 o superior, 64 bits</small>
+      </div>
+      <canvas data-sec="cierre" data-tema role="img" aria-label="Teléfono y reloj con GymLog"></canvas>
+    </div>
+    <ol class="pasos">
+      <li><h3>Abre el archivo descargado</h3><p>Está en la notificación o en tu carpeta Descargas.</p></li>
+      <li><h3>Permite la instalación</h3><p>Android pregunta si confías en tu navegador. Actívalo y vuelve atrás.</p></li>
+      <li><h3>¿Tienes un Samsung?</h3><p>Si aparece «Bloqueador automático», apágalo en Ajustes, Seguridad y privacidad. También frena las actualizaciones; puedes volver a encenderlo después de cada una.</p></li>
+      <li><h3>Y ya está</h3><p>Las versiones nuevas te llegan dentro de GymLog. No tendrás que volver aquí.</p></li>
+    </ol>
+  </div>
+  <details><summary>Más opciones y comprobaciones</summary>
+    <ul><li><a href="https://github.com/lastHunter956/Gymlog/releases/latest/download/gymlog-watch.apk">App del reloj por separado</a><span>4,8 MB, por si quieres instalarla a mano: la app del teléfono ya la lleva dentro</span></li>
+    <li><a href="https://github.com/lastHunter956/Gymlog/releases" rel="noopener">Novedades y versiones anteriores</a><span>Lista completa en GitHub</span></li>
+    <li><a href="https://github.com/lastHunter956/Gymlog/releases/latest/download/SHA256SUMS.txt">Huella SHA-256</a><span>Para comprobar que el archivo es el original</span></li></ul>
+  </details>
+</section>
+</main>
+
+<footer>
+  <a class="marca" href="#inicio" aria-label="GymLog, volver arriba"><svg><use href="#emblema"/></svg><span>GymLog</span></a>
+  <nav aria-label="Enlaces del pie"><a href="https://github.com/lastHunter956/Gymlog/issues">Avisar de un fallo</a><a href="./legal.html#privacidad">Privacidad</a><a href="./legal.html#condiciones">Términos</a><a href="./legal.html#salud">Aviso de salud</a><a href="./legal.html#licencias">Licencias</a></nav>
+  <p>Modelo del cuerpo: <a href="https://github.com/robin38n/human-muscle-rig" rel="noopener">human-muscle-rig</a> © 2026 Robin Neubauer, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, con colores modificados. Adaptado de <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science, CC BY 4.0. Ejercicios: <a href="https://github.com/laurentwu/open-exercises-dataset" rel="noopener">Open Exercises Dataset</a>, Laurent Wu, CC BY 4.0, adaptados.</p>
+</footer>
+</body>
+</html>
